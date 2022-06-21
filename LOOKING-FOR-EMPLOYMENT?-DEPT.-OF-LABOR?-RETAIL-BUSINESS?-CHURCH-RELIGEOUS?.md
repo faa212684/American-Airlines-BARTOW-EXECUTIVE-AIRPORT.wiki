@@ -1,1 +1,1 @@
-###, ###, ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### #
+###, ###, ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### # I'VE ALSO NOTICED BUSINESS AND MANAGEMENT HAVE POSUTIONS IN THIS? IF YOU HAVE TAKEN MANAGEMENT THEN YOU TAKE AN ADDENDUM?
